@@ -1,0 +1,25 @@
+            <div class="select-wrap"><label for="bookSelect">BOOK</label><select id="bookSelect"><option>Loading books…</option></select></div>
+            <div class="select-wrap chapter-select"><label for="chapterSelect">CHAPTER</label><select id="chapterSelect" disabled><option>—</option></select></div>
+            <button id="loadChapter" class="primary-btn" disabled>Read chapter <span>→</span></button>
+          </div>
+          <form id="searchForm" class="search-bar">
+            <span>⌕</span><input id="passageSearch" placeholder="Find a passage, e.g. John 3:16 or Psalm 23" aria-label="Search Bible passage">
+            <button type="submit">Search</button>
+          </form>
+          <div id="readerMessage" class="reader-message">Loading the books of the Bible…</div>
+          <article id="chapterContent" class="chapter-card">
+            <div class="empty-state"><div class="empty-icon">✧</div><h3>Your reading starts here</h3><p>Select a book and chapter to begin exploring Scripture.</p></div>
+          </article>
+          <div class="chapter-footer"><button id="prevChapter" class="outline-btn" disabled>← Previous</button><span id="chapterPosition">Choose a chapter</span><button id="nextChapter" class="outline-btn" disabled>Next →</button></div>
+        </div>
+        <aside class="right-column">
+          <div class="side-card daily-card"><span class="eyebrow">A VERSE TO KEEP</span><div class="daily-star">✦</div><blockquote id="dailyVerse">“The LORD is my shepherd: I shall lack nothing.”</blockquote><strong id="dailyReference">Psalm 23:1</strong><button id="newRandom" class="text-link">Get another verse ↗</button></div>
+          <div class="side-card tip-card"><span class="eyebrow">READING TIP</span><h4>Take your time.</h4><p>Read a passage slowly. Notice a word or phrase that stands out, and think about what it means in your day.</p></div>
+          <div class="api-credit">Scripture provided by <a href="https://bible-api.com/" target="_blank" rel="noreferrer">bible-api.com</a></div>
+        </aside>
+      </section>
+    </section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
